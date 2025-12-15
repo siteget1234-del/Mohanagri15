@@ -1615,8 +1615,8 @@ export default function Home() {
                   }
                 ];
 
-                // Flatten all crops with their categories
-                const allCrops = CROP_CATEGORIES.flatMap(category => 
+                // Flatten all PREDEFINED crops with their categories
+                const predefinedCrops = CROP_CATEGORIES.flatMap(category => 
                   category.crops.map(crop => {
                     // Find first blog post for this crop
                     const cropBlogs = blogs.filter(blog => blog.selectedCrop === crop);
@@ -1629,6 +1629,21 @@ export default function Home() {
                     };
                   })
                 );
+
+                // Add CUSTOM CROPS from shopData (admin-added crops)
+                const customCropsData = (shopData?.customCrops || []).map(customCrop => {
+                  const cropBlogs = blogs.filter(blog => blog.selectedCrop === customCrop.name);
+                  const firstBlogImage = cropBlogs.length > 0 ? cropBlogs[0].image : null;
+                  
+                  return {
+                    name: customCrop.name,
+                    image: firstBlogImage || `/images/crops/${customCrop.name}.webp`, // Use first blog image or fallback
+                    category: customCrop.category
+                  };
+                });
+
+                // Merge predefined and custom crops
+                const allCrops = [...predefinedCrops, ...customCropsData];
                 
                 // Add post count and index to each crop
                 const cropsWithData = allCrops.map((crop, index) => ({

@@ -1370,10 +1370,10 @@ export default function Home() {
         </section>
       )}
 
-      {/* Categories - Always show all 4 */}
+      {/* Categories - Always show all 5 */}
       {!showSearch && !selectedCategory && (
         <section className="container mx-auto px-4 py-6">
-          <div className="grid grid-cols-4 gap-2">
+          <div className="grid grid-cols-5 gap-2">
             {categoriesWithCounts.map(category => (
               <button
                 key={category.slug}

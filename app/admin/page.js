@@ -629,7 +629,8 @@ export default function AdminDashboard() {
       'పసుపు': 'turmeric', 'అల్లం': 'ginger',
       
       // Telugu to English - Common Words
-      'విత్తనం': 'seed', 'విత్తనాలు': 'seeds', 'పొడి': 'powder podi',
+      'విత్తనం': 'seed', 'విత్తనాలు': 'seeds', 'మొలక': 'seedling', 'మొలకలు': 'seedlings',
+      'పొడి': 'powder podi',
       'ఎరువు': 'fertilizer', 'క్రిమిసంహారిణి': 'pesticide insecticide',
       'యూరియా': 'urea', 'ఎన్పికె': 'npk', 'ద్రవ': 'liquid drava',
       'సేంద్రీయ': 'organic', 'సహజ': 'natural', 'సంకర': 'hybrid'

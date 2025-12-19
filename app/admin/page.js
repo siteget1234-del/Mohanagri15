@@ -73,7 +73,8 @@ export default function AdminDashboard() {
     { name: 'విత్తనాలు', icon: '🌱', slug: 'seeds' },
     { name: 'పోషణ', icon: '🌿', slug: 'nutrition' },
     { name: 'రక్షణ', icon: '🛡️', slug: 'protection' },
-    { name: 'హార్డ్‌వేర్', icon: '🔧', slug: 'hardware' }
+    { name: 'హార్డ్‌వేర్', icon: '🔧', slug: 'hardware' },
+    { name: 'మొలకలు', icon: '🌾', slug: 'seedlings' }
   ];
 
   // Product Form
